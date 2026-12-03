@@ -1,7 +1,7 @@
 {
   "qq_number": "1010024897",
   "group_number": "1045398702",
-  "updated_at": "2026-12-03T12:03:26+00:00",
+  "updated_at": "2026-12-03T12:05:53+00:00",
   "skins": [
     {
       "name": "拂页蝶の塞壬Siren",
@@ -140,6 +140,13 @@
       "thumb": "拂页蝶の夜-闷音.bds_py_26_light_thumb.png",
       "full": "拂页蝶の夜-闷音.bds_py_26_light_thumb.png",
       "file_id": "24ca1904a53414a5b4e2e0758a4e472f"
+    },
+    {
+      "name": "拂页蝶の夜",
+      "file": "拂页蝶の夜-脆音.bds",
+      "thumb": "拂页蝶の夜-脆音.bds_py_26_light_thumb.png",
+      "full": "拂页蝶の夜-脆音.bds_py_26_light_thumb.png",
+      "file_id": "aafd0fb167220bfb99f41666c6746a46"
     }
   ]
 }
